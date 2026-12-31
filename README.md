@@ -4,6 +4,8 @@ Editor de patches y de sistema para el **BOSS GP-10 Guitar Processor** que corre
 
 **[Abrir el editor](https://tomascenfo.github.io/boss-gp-10-editor/)**
 
+O simplemente descarga `index.html` y ábrelo en tu browser
+
 ![Pantalla principal del editor](editor.png)
 
 *Unofficial web-based patch and system editor for the BOSS GP-10, using the Web MIDI API. The interface is in Spanish.*
